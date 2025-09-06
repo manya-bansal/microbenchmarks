@@ -1,0 +1,2 @@
+Total time for 1000 kernel launches: 2.646 ms
+Average kernel launch latency: 2.646 μs

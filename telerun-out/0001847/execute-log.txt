@@ -1,0 +1,17 @@
+CUDA Kernel Launch Latency Benchmark
+=====================================
+
+Method 1: CPU timing with cudaDeviceSynchronize()
+Total time for 1000 launches: 5.53 ms
+Average launch + execution latency: 5.53 μs
+
+Method 2: CUDA Events timing
+Total GPU time for 1000 launches: 2.71 ms
+Average GPU launch + execution time: 2.71 μs
+
+Method 3: Launch overhead only (async)
+Total launch time for 1000 async launches: 2.67 ms
+Average launch overhead: 2.67 μs
+
+Device: NVIDIA RTX 4000 Ada Generation
+Compute Capability: 8.9
